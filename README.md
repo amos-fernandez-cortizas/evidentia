@@ -6,7 +6,7 @@ Web application for our startup and its product, Audit-in-a-Box.
 ## Role Assignment Criteria
 | Amós Fernández Cortizas | CEO | He took the initiative from the start, proposing how to organise the project and divide the work, which shows the leadership and vision this role requires.  |
 | [Alejandro] | [role] | [reason] |
-| [Coque] | [role] | [reason] |
+| Jorge Enrique Lara Tondorf | CTO | He is responsible for the technological direction of Evidentia. He focuses on software development, technical architecture and the implementation of the Audit-in-a-Box platform. His interest in technology and computer systems makes him suitable for leading the technical development of the project. |
 | [Luis] | [role] | [reason] |
 | [Nelson] | [role] | [reason] |
 | [Victor] | CMO | He is very sociable and enjoys marketing, a subject he has a good grasp of, which makes him well suited to promoting the brand and attracting customers. |
