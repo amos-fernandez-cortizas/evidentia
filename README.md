@@ -4,12 +4,16 @@ Web application for our startup and its product, Audit-in-a-Box.
 
 ## Product Design
 ## Role Assignment Criteria
-| Amós Fernández Cortizas | CEO | Because is the person  |
+| Amós Fernández Cortizas | CEO | He took the initiative from the start, proposing how to organise the project and divide the work, which shows the leadership and vision this role requires.  |
 | [Alejandro] | [role] | [reason] |
 | [Coque] | [role] | [reason] |
 | [Luis] | [role] | [reason] |
 | [Nelson] | [role] | [reason] |
-| [Victor] | CMO |  |
+| [Victor] | CMO | He is very sociable and enjoys marketing, a subject he has a good grasp of, which makes him well suited to promoting the brand and attracting customers. |
+
+We assigned the roles according to each member's skills and interests,
+while keeping the workload balanced across the team.
+
 ## Technologies Used
 - **HTML:** structure and content of the pages.
 - **CSS:** a shared stylesheet (`css/global.css`) for colours and fonts.
