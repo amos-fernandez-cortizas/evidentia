@@ -25,6 +25,8 @@ while keeping the workload balanced across the team.
 - Created `index.html`, the first version of our home page.
 - Added links to the member pages in `public/team.html`.
 - Improved the design of the home page and the global stylesheet.
+- Created and edited the `public/product.html`.
+- Edited and upgraded the `public/team.html`.
 ## Problems During the Development
 - **404 error on the Team page:** `team.html` was in `public/public/`.
   We moved it to `public/`.
