@@ -4,11 +4,30 @@ Web application for our startup and its product, Audit-in-a-Box.
 
 ## Product Design
 ## Role Assignment Criteria
+| Amós Fernández Cortizas | CEO | He took the initiative from the start, proposing how to organise the project and divide the work, which shows the leadership and vision this role requires.  |
+| [Alejandro] | [role] | [reason] |
+| [Coque] | [role] | [reason] |
+| [Luis] | [role] | [reason] |
+| [Nelson] | [role] | [reason] |
+| [Victor] | CMO | He is very sociable and enjoys marketing, a subject he has a good grasp of, which makes him well suited to promoting the brand and attracting customers. |
+
+We assigned the roles according to each member's skills and interests,
+while keeping the workload balanced across the team.
+
 ## Technologies Used
 - **HTML:** structure and content of the pages.
 - **CSS:** a shared stylesheet (`css/global.css`) for colours and fonts.
+- **Home page design:** header with navigation, hero section and cards,
+  using CSS variables, flexbox and grid.
+- **AI assistant (Claude):** help with the design, CSS and troubleshooting.
 ## Partner Selection
 ## Description of Our Team Work
 - Created `index.html`, the first version of our home page.
+- Added links to the member pages in `public/team.html`.
+- Improved the design of the home page and the global stylesheet.
 ## Problems During the Development
+- **404 error on the Team page:** `team.html` was in `public/public/`.
+  We moved it to `public/`.
+- **Rejected push:** the remote had changes we did not have locally. We
+  merged them with `git pull --no-rebase` before pushing.
 ## Conclusions
