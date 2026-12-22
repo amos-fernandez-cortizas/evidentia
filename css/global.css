@@ -83,3 +83,11 @@ footer {
   padding: 2rem;
   color: var(--muted);
 }
+
+.photo {
+  width: 250px;
+  height: 320px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 12px;
+}
