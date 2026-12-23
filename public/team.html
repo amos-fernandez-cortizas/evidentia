@@ -2,45 +2,64 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evidentia organisational chart and team members.">
   <title>Team - Evidentia</title>
   <link rel="stylesheet" href="../css/global.css">
+  <script src="../js/main.js" defer></script>
 </head>
 <body>
-  <a href="../index.html">Home</a>
-
-  <header class="hero">
-    <h1>About Evidentia &amp; Our Team</h1>
-    <p class="subheadline">
-      Mission, vision, the story behind our cryptographic audit approach, and the people building it.
-    </p>
+  <header class="site-header">
+    <a class="logo" href="../index.html">EVIDENTIA</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="about.html">About</a>
+      <a href="team.html" aria-current="page">Team</a>
+      <a href="blog.html">Blog</a>
+      <a href="partners.html">Partners</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
   </header>
 
   <main>
-    <section class="about-startup">
-      <h2>Mission &amp; Vision</h2>
-      <p><strong>Mission:</strong> Our mission is to close the gap between cryptographic theory and real-world deployemt through non-intrusive posture checks, clear remediation guidance, and privacy-respecting evidence packs.</p>
-      <p><strong>Vision:</strong> Our vision is an European digital ecosystem where ethical cryptography is implemented correctly by default- and where continuous compliance is effortless and crypto-agile across every organization.</p>
-
-      <h2>Our Story</h2>
-      <p>We come from everywhere across the world, from South America all the way to Spain. The six members of the company Evidentia decided collectivvely that there was a need on stability on the way webs where created and updated.</p>
-      <p>Across industries, we saw European SMEs struggling with the same gap: strong cryptographic standards existed on paper, yet real-world implementations—TLS configurations, expiring certificates, and undocumented key hygiene—were often left unchecked until an audit or incident forced a panic. Traditional red-team engagements were too expensive and intrusive, while one-off PDF reports became outdated the moment infrastructure changed.</p>
-      <p>That is why we built Audit-in-a-Box: a non-intrusive, fixed-price subscription that continuously verifies cryptographic posture, provides clear remediation steps, and generates timestamped evidence mapped to GDPR Art. 32 and eIDAS—without ever touching live customer traffic. </p>
-      <p>Today, our mission remains straightforward: replace outdated checklists and reactive firefighting with continuous, ethical verification—so every growing organization can operate with clear, audit-ready cryptography and stay prepared for what comes next.</p>
-      <h2>Organisational Structure</h2>
-      <p>...</p>
+    <section class="hero">
+      <h1>Our Team</h1>
+      <p>The people building Evidentia. Read more about our <a href="about.html">mission and story</a>.</p>
     </section>
 
-    <section class="team-section">
-      <h2>Our Team</h2>
-      <ul>
-        <li><a href="member-amos.html">Amós Fernández Cortizas: CEO</a></li>
-        <li><a href="member-victor.html">Víctor Horcajo Perea: CMO</a></li>
-        <li><a href="member-nelson.html">Nelson Odilon Campos Silvera: Rol de empresa</a></li>
-        <li><a href="member-coque.html">Nombre Apellido1 Apellido2: Rol de empresa</a></li>
-        <li><a href="member-alejandro.html">Alejandro Gragera Garcés: Rol de empresa</a></li>
-        <li><a href="member-luis.html">Luis Lajos Baena: Rol de empresa</a></li>
-      </ul>
+    <section>
+      <h2>Organisational chart</h2>
+      <div class="org-chart" role="img" aria-label="Organisational chart: CEO at the top, with CTO, CMO and the rest of the founding team below">
+        <div class="org-box org-top"><a href="member-amos.html">Amós Fernández Cortizas</a><span>CEO</span></div>
+        <div class="org-row">
+          <div class="org-box"><a href="member-coque.html">Jorge Enrique Lara Tondorf</a><span>CTO</span></div>
+          <div class="org-box"><a href="member-victor.html">Víctor Horcajo Perea</a><span>CMO</span></div>
+          <div class="org-box"><a href="member-alejandro.html">Alejandro Gragera Garcés</a><span>Role to be confirmed</span></div>
+          <div class="org-box"><a href="member-luis.html">Luis Lajos Baena</a><span>Role to be confirmed</span></div>
+          <div class="org-box"><a href="member-nelson.html">Nelson Odilon Campos Silvera</a><span>Role to be confirmed</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Team members</h2>
+      <div class="cards">
+        <article class="card"><h3><a href="member-amos.html">Amós Fernández Cortizas</a></h3><p>CEO</p></article>
+        <article class="card"><h3><a href="member-coque.html">Jorge Enrique Lara Tondorf</a></h3><p>CTO</p></article>
+        <article class="card"><h3><a href="member-victor.html">Víctor Horcajo Perea</a></h3><p>CMO</p></article>
+        <article class="card"><h3><a href="member-alejandro.html">Alejandro Gragera Garcés</a></h3><p>Role to be confirmed</p></article>
+        <article class="card"><h3><a href="member-luis.html">Luis Lajos Baena</a></h3><p>Role to be confirmed</p></article>
+        <article class="card"><h3><a href="member-nelson.html">Nelson Odilon Campos Silvera</a></h3><p>Role to be confirmed</p></article>
+      </div>
     </section>
   </main>
+
+  <footer>
+    <p>&copy; 2026 Evidentia. Fictional startup created for a university practical work.</p>
+    <p><a href="faq.html">FAQ &amp; legal</a> &middot; <a href="contact.html">Contact</a></p>
+  </footer>
 </body>
 </html>
