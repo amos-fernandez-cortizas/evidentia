@@ -28,6 +28,8 @@ while keeping the workload balanced across the team.
 - Improved the design of the home page and the global stylesheet.
 - Created and edited the `public/product.html`.
 - Edited and upgraded the `public/team.html`.
+- Added a custom `404.html` page for broken or non-existent links.
+- Added `.gitignore` to keep system and editor files out of the repository.
 ## Problems During the Development
 - **404 error on the Team page:** `team.html` was in `public/public/`.
   We moved it to `public/`.
