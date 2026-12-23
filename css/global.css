@@ -189,10 +189,19 @@ footer {
 }
 .photo-gallery figcaption { color: var(--muted); margin-top: 0.5rem; text-align: center; }
 
-/* --- CV --- */
+
 .cv { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 1rem; }
 .timeline { border-left: 3px solid var(--primary); padding-left: 1rem; }
 .timeline h4 { margin: 0; }
 .timeline p { margin: 0 0 1.2rem; color: var(--muted); }
 .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
 .tags li { background: var(--primary); color: var(--white); border-radius: 999px; padding: 0.2rem 0.9rem; }
+
+
+.photo-gallery { display: flex; flex-wrap: wrap; gap: 1rem; }
+.photo-gallery figure { margin: 0; }
+.photo-gallery img { width: 260px; height: 320px; object-fit: cover; border-radius: 14px; }
+.cv { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 1rem; }
+.timeline { border-left: 3px solid #0b7a75; padding-left: 1rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+.tags li { background: #0b7a75; color: white; border-radius: 999px; padding: 0.2rem 0.9rem; }
