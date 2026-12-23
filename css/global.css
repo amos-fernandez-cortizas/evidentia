@@ -172,3 +172,19 @@ footer {
   border: 2px dashed #cbd6de; border-radius: 12px; color: var(--muted);
   padding: 2rem 1rem; text-align: center; margin: 0.6rem 0;
 }
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 320px));
+  gap: 1.2rem;
+  margin: 1rem 0 2rem;
+}
+.photo-gallery figure { margin: 0; }
+.photo-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+.photo-gallery figcaption { color: var(--muted); margin-top: 0.5rem; text-align: center; }
