@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evidentia news, product milestones and insights.">
+  <title>Blog - Evidentia</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html">EVIDENTIA</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
+      <a href="../index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="about.html">About</a>
+      <a href="team.html">Team</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a href="partners.html">Partners</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>News &amp; Blog</h1>
+      <p>Product updates, case studies and insights on cryptography and compliance.</p>
+    </section>
+
+    <section>
+      <div class="filters" role="group" aria-label="Filter posts by category">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="product" aria-pressed="false">Product</button>
+        <button type="button" class="filter-button" data-filter="insights" aria-pressed="false">Insights</button>
+        <button type="button" class="filter-button" data-filter="company" aria-pressed="false">Company</button>
+      </div>
+      <div class="cards">
+        <article class="card post" data-category="product">
+          <p class="post-meta">2026-12-22 &middot; product</p>
+          <h3>Audit-in-a-Box is here</h3>
+          <p>We are launching the first version of Audit-in-a-Box: continuous TLS and certificate checks, a clear posture score, and evidence packs mapped to GDPR Article 32 and eIDAS, at a fixed monthly price SMEs can plan around.</p>
+        </article>
+        <article class="card post" data-category="insights">
+          <p class="post-meta">2026-12-15 &middot; insights</p>
+          <h3>Why one-off audit PDFs expire so fast</h3>
+          <p>A certificate is renewed, a cipher suite is enabled for compatibility, a subdomain is forgotten. Security posture changes every week, so the evidence you show customers and regulators has to be continuous too.</p>
+        </article>
+        <article class="card post" data-category="insights">
+          <p class="post-meta">2026-12-08 &middot; insights</p>
+          <h3>GDPR Article 32 in plain language</h3>
+          <p>Article 32 asks for appropriate technical measures such as encryption and regular testing. We explain what that means in practice for a small company and how documented, repeated checks turn it into evidence.</p>
+        </article>
+        <article class="card post" data-category="company">
+          <p class="post-meta">2026-12-01 &middot; company</p>
+          <h3>Building Evidentia as a student startup</h3>
+          <p>How our team split the roles of CEO, CTO and CMO, organised the repository, and learned HTML, CSS, JavaScript and GitHub Pages by building this site incrementally.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Evidentia. Fictional startup created for a university practical work.</p>
+    <p><a href="faq.html">FAQ &amp; legal</a> &middot; <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>
