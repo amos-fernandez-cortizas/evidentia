@@ -10,7 +10,7 @@ Web application for our startup and its product, Audit-in-a-Box.
 | [Luis] | [role] | [reason] |
 | [Nelson] | [role] | [reason] |
 | [Victor] | CMO | He is very sociable and enjoys marketing, a subject he has a good grasp of, which makes him well suited to promoting the brand and attracting customers. |
-
+| [Coque] | [role] | [reason] |
 We assigned the roles according to each member's skills and interests,
 while keeping the workload balanced across the team.
 
@@ -20,6 +20,7 @@ while keeping the workload balanced across the team.
 - **Home page design:** header with navigation, hero section and cards,
   using CSS variables, flexbox and grid.
 - **AI assistant (Claude):** help with the design, CSS and troubleshooting.
+- **JavaScript:** validates the contact form in the browser and shows feedback. No data is stored or sent.
 ## Partner Selection
 ## Description of Our Team Work
 - Created `index.html`, the first version of our home page.
