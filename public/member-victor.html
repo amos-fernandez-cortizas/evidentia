@@ -1,28 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Victor - Evidentia</title>
-<link rel="stylesheet" href="../css/global.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Víctor Horcajo Perea - Evidentia</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --primary-hover: #142842;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --text: #1f2937;
+      --text-muted: #5a6577;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 3rem;
+    }
+
+    /* Barra de navegación */
+    nav {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    /* Contenedor principal */
+    .container {
+      max-width: 820px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Tarjeta de perfil */
+    .profile-card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    /* Encabezado */
+    .profile-header {
+      background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+      color: #ffffff;
+      padding: 2.5rem 2.25rem;
+    }
+
+    .profile-header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .role-badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    /* Contenido interno */
+    .profile-body {
+      padding: 2.25rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.45rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 0.85rem;
+      color: #334155;
+    }
+
+    /* Etiquetas de habilidades */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .skill-tag {
+      background-color: #eef2f6;
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid #dbe3ec;
+    }
+
+    /* Galería de fotos */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .photo-grid figure {
+      margin: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: #f8fafc;
+    }
+
+    .photo-grid img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .photo-grid img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Botones */
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background-color: #eef2f6;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .profile-header, .profile-body {
+        padding: 1.5rem;
+      }
+      .profile-header h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
 </head>
 <body>
-<a href="../index.html">Home</a>
-<a href="team.html">Team</a>
-<h1>Víctor Horcajo Perea</h1>
-<p><strong>Role:</strong> CMO</p>
-<h2>Bio</h2>
-<p>I am Victor Horcajo Perea, formal student on Universidad Francisco de Vitoria, in Pozuelo. At the same time I work as the CMO of the company Evidentia.</p>
-<p>I consider myself as a really focused person, really reliable and someone who does never leave something half done. </p>
-<p> I have basic experience on sales, knowing how to give people what they need, and some basic learning on C, Git, Github, Arduino and some other </p>
-<p> At Evidentia my main purpose is to show to other companies the need of our product, while also helping with some core programming if needed </p>
-<h2>Photos</h2>
-<img src="../assets/images/Victor-1.jpg" alt="Photo of Victor1" width="250">
-<img src="../assets/images/Victor-2.jpg" alt="Photo of Victor2" width="250">
-<h2>Curriculum vitae</h2>
-<p>Education, skills and experience.</p>
-<a href="../assets/docs/cv-amos.pdf">Download CV</a>
-<h2>Social media</h2>
-<a href="https://github.com/Victor-Horcajo-Perea">GitHub</a>
-</body>
 
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="team.html">Team</a>
+  </nav>
+
+  <main class="container">
+    <article class="profile-card">
+      
+      <header class="profile-header">
+        <h1>Víctor Horcajo Perea</h1>
+        <span class="role-badge">CMO &amp; Co-founder at Evidentia</span>
+      </header>
+
+      <div class="profile-body">
+
+        <section>
+          <h2>Bio</h2>
+          <p>
+            I am Víctor Horcajo Perea, a student at <strong>Universidad Francisco de Vitoria</strong> in Pozuelo, 
+            while also serving as the <strong>Chief Marketing Officer (CMO)</strong> at Evidentia.
+          </p>
+          <p>
+            I consider myself a focused and reliable person who never leaves a task half done. I have foundational 
+            experience in sales—understanding how to deliver what people truly need—alongside technical knowledge 
+            in C, Git, GitHub, and Arduino.
+          </p>
+          <p>
+            At Evidentia, my main goal is to show other companies the value and necessity of our product, 
+            while also supporting core programming whenever needed.
+          </p>
+
+          <div class="skills-list">
+            <span class="skill-tag">Marketing &amp; Sales</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">Arduino</span>
+            <span class="skill-tag">Team Leadership</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Photos</h2>
+          <div class="photo-grid">
+            <figure>
+              <img src="../assets/images/Victor-1.jpg" alt="Photo of Víctor Horcajo Perea">
+            </figure>
+            <figure>
+              <img src="../assets/images/Victor-2.jpg" alt="Víctor Horcajo Perea working">
+            </figure>
+          </div>
+        </section>
+
+        <section>
+          <h2>Curriculum Vitae</h2>
+          <p>Education, skills, and experience at Evidentia and Universidad Francisco de Vitoria.</p>
+          <div class="actions">
+            <a href="../assets/docs/cv-victor-horcajo.pdf" class="btn btn-primary" download>Download CV (PDF)</a>
+          </div>
+        </section>
+
+        <section>
+          <h2>Social Media</h2>
+          <div class="actions">
+            <a href="https://github.com/Victor-Horcajo-Perea" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </section>
+
+      </div>
+    </article>
+  </main>
+
+</body>
 </html>
