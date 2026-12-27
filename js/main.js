@@ -64,6 +64,13 @@ document.addEventListener("DOMContentLoaded", function () {
   // --- Contact form validation (front-end only) -----------------------------
   var form = document.getElementById("contact-form");
   if (form) {
+    if (!document.getElementById("error-name") ||
+        !document.getElementById("error-email") ||
+        !document.getElementById("error-message") ||
+        !document.getElementById("consent")) {
+      return;
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       var feedback = document.getElementById("form-feedback");

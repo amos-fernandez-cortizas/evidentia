@@ -2,18 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a demonstration of Evidentia Audit-in-a-Box.">
   <title>Contact - Evidentia</title>
   <link rel="stylesheet" href="../css/global.css">
+  <script src="../js/main.js" defer></script>
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <a class="logo" href="../index.html">EVIDENTIA</a>
-    <nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
       <a href="../index.html">Home</a>
       <a href="product.html">Product</a>
+      <a href="about.html">About</a>
       <a href="team.html">Team</a>
-      <a href="contact.html">Contact</a>
+      <a href="blog.html">Blog</a>
+      <a href="partners.html">Partners</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="faq.html">FAQ</a>
     </nav>
   </header>
 
@@ -35,7 +42,10 @@
     </form>
   </main>
 
-  <footer>&copy; 2026 Evidentia</footer>
+  <footer>
+    <p>&copy; 2026 Evidentia. Fictional startup created for a university practical work.</p>
+    <p><a href="faq.html">FAQ &amp; legal</a> &middot; <a href="contact.html">Contact</a></p>
+  </footer>
   <script src="../js/contact.js"></script>
 </body>
 </html>
