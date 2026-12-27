@@ -57,6 +57,78 @@
       </ul>
     </section>
 
+
+    <section>
+      <h2>Key features</h2>
+      <div class="cards">
+        <article class="card"><h3>Continuous TLS checks</h3><p>We verify TLS versions, cipher suites and certificate chains on a schedule, not just once a year, so a weak configuration is caught within days instead of at the next audit.</p></article>
+        <article class="card"><h3>Certificate expiry alerts</h3><p>Expired certificates are one of the most common and most avoidable outages. Audit-in-a-Box tracks every expiry date and warns you before a certificate lapses.</p></article>
+        <article class="card"><h3>Plain-language findings</h3><p>Every finding comes with a priority and a concrete remediation step written for non-specialists, so a small team can fix what matters first.</p></article>
+        <article class="card"><h3>Evidence packs</h3><p>Timestamped exports mapped to GDPR Article 32 and eIDAS, ready to attach to enterprise security questionnaires and regulator requests.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Use cases</h2>
+      <ul>
+        <li><strong>Fintech startups</strong> that must answer bank and enterprise security questionnaires before they can sign their first big client.</li>
+        <li><strong>SMEs with an online shop</strong> that need to prove their payment and login pages use strong, up-to-date encryption.</li>
+        <li><strong>SaaS companies</strong> preparing for GDPR reviews who need documented, dated evidence instead of screenshots.</li>
+        <li><strong>Agencies and IT providers</strong> who manage several client domains and want one dashboard for every certificate and TLS score.</li>
+      </ul>
+    </section>
+
+    <section class="pricing">
+      <h2>Pricing plans</h2>
+      <p>Fixed-price subscription, no surprise consulting hours. Every plan includes continuous checks, expiry alerts and evidence-pack exports.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Starter</h3>
+          <p class="price">EUR 49 <span>/ month</span></p>
+          <ul>
+            <li>Up to 5 domains</li>
+            <li>Weekly TLS and certificate checks</li>
+            <li>Certificate expiry alerts</li>
+            <li>Evidence packs (PDF export)</li>
+          </ul>
+          <a class="button" href="contact.html">Request a demo</a>
+        </article>
+        <article class="card featured">
+          <h3>Growth</h3>
+          <p class="price">EUR 119 <span>/ month</span></p>
+          <ul>
+            <li>Up to 25 domains</li>
+            <li>Daily TLS and certificate checks</li>
+            <li>Certificate expiry alerts</li>
+            <li>Evidence packs mapped to GDPR Art. 32 and eIDAS</li>
+            <li>Priority remediation guidance</li>
+          </ul>
+          <a class="button" href="contact.html">Request a demo</a>
+        </article>
+        <article class="card">
+          <h3>Scale</h3>
+          <p class="price">EUR 249 <span>/ month</span></p>
+          <ul>
+            <li>Up to 100 domains</li>
+            <li>Daily checks across all domains</li>
+            <li>Certificate expiry alerts</li>
+            <li>Evidence packs mapped to GDPR Art. 32 and eIDAS</li>
+            <li>Multi-team access and custom reports</li>
+          </ul>
+          <a class="button" href="contact.html">Request a demo</a>
+        </article>
+      </div>
+      <p class="note">More than 100 domains? <a href="contact.html">Contact us</a> for a custom plan.</p>
+
+      <form id="price-calculator" class="calculator" novalidate>
+        <h3>Which plan do I need?</h3>
+        <label for="domains">How many domains do you want to audit?</label>
+        <input type="number" id="domains" min="1" step="1" placeholder="e.g. 12">
+        <button class="button" type="submit">Recommend a plan</button>
+        <p id="calculator-result" role="status"></p>
+      </form>
+    </section>
+
     <section class="pricing-bar">
       <p>
         <strong>Fixed-price subscription. No surprise consulting hours.</strong> Built for SMEs, SaaS startups, and fintechs that need continuous proof—not one-off PDFs that expire next week.
