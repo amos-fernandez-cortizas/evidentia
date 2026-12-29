@@ -59,8 +59,8 @@ Sitemap of the web:
 | Amós Fernández Cortizas | CEO | He took the initiative from the start, proposing how to organise the project and divide the work, which shows the leadership and vision this role requires.  |
 | Alejandro Gragera Garcés | CPO | [reason] |
 | Jorge Enrique Lara Tondorf | CTO | He is responsible for the technological direction of Evidentia. He focuses on software development, technical architecture and the implementation of the Audit-in-a-Box platform. His interest in technology and computer systems makes him suitable for leading the technical development of the project. |
-| Luis Lajos Baena | CFO | He is in charge of the money part of the company, the financial planning and the prices of the plans. He is organised and responsible, so this role fits him. |
-| Nelson Odilon Campos Silvera | COO and Lead Designer | [reason] |
+| Luis Lajos Baena | CFO | He is organised and takes care of the visual side and presentation of the profile, so this role fits him.|
+| Nelson Odilon Campos Silvera | COO and Lead Designer | He is in charge of the day to day organisation of the company, the internal workflows and the visual design of the web. He is practical and detail oriented, so keeping everything consistent and working well fits him. |
 | Victor Horcajo Perea | CMO | He is very sociable and enjoys marketing, a subject he has a good grasp of, which makes him well suited to promoting the brand and attracting customers. |
 
 We assigned the roles according to each member's skills and interests,
@@ -114,28 +114,12 @@ In the partners page we put the link to the official web of each company.
 - Added `.gitignore` to keep system and editor files out of the repository.
 - Developed and upgraded member pages.
 
-The work of Jorge (CTO) in the project was mainly the technical part:
+The work of Nelson (COO and Lead Designer) combined team-wide checks with his own section:
 
-- He organised the structure of the repository and the publication of
-  the web with GitHub Pages.
-- He made the global stylesheet `css/global.css` with the colours, the
-  header, the cards, the organigram and the design for mobile.
-- He made `js/main.js` with the mobile menu, the FAQ, the filters of
-  the blog and the calculator of prices.
-- He created the about page (`public/about.html`) with the mission, the
-  vision and the story of the startup.
-- He upgraded the team page with the organigram and the role of each
-  member.
-- He created the blog page with the news and the filters by category.
-- He created the partners page with the companies of our sector.
-- He made his own member page with his biography, his work as CTO, two
-  real photos and his CV in PDF.
-- He added the prices and the calculator to the product page.
-- He revised all the links of the web and fixed the ones that were
-  broken, for example the links of the footer of the home page and the
-  photos that had `.jpg` instead of `.jpeg`.
-- He helped with the Git part when there were problems with the pushes
-  and the merges between the members of the group.
+- He reviewed pages, links and role labels across the project to keep the site consistent with `public/team.html` and helped coordinate updates with the group.
+- He built and updated his individual member page (`public/member-nelson.html`) with his bio, role, two real photos and GitHub link.
+- He created and uploaded his CV in PDF (`docs/cv-nelson.pdf`) to the `docs/` folder.
+- He consolidated his profile styles into the shared stylesheet (`css/global.css`) and adjusted photo framing (`object-position`) so it matched the rest of the layout.
 
 ## Problems During the Development
 - **404 error on the Team page:** `team.html` was in `public/public/`.
