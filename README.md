@@ -57,7 +57,7 @@ Sitemap of the web:
 
 ## Role Assignment Criteria
 | Amós Fernández Cortizas | CEO | He took the initiative from the start, proposing how to organise the project and divide the work, which shows the leadership and vision this role requires.  |
-| Alejandro Gragera Garcés | CPO | [reason] |
+| Alejandro Gragera Garcés | CPO | When deciding what the service the startup would be focused on developing, he questioned who it would interest and wether it would really be usefull for today's industry. He also communicates with the team well and isnt afraid of debates, such as what the use cases of the product would be. For these reasons, his profile is suited for the job. |
 | Jorge Enrique Lara Tondorf | CTO | He is responsible for the technological direction of Evidentia. He focuses on software development, technical architecture and the implementation of the Audit-in-a-Box platform. His interest in technology and computer systems makes him suitable for leading the technical development of the project. |
 | Luis Lajos Baena | CFO | He is organised and takes care of the visual side and presentation of the profile, so this role fits him.|
 | Nelson Odilon Campos Silvera | COO and Lead Designer | He is in charge of the day to day organisation of the company, the internal workflows and the visual design of the web. He is practical and detail oriented, so keeping everything consistent and working well fits him. |
